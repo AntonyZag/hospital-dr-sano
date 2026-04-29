@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hospital Dr. Sano</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .hero {
+      background: linear-gradient(rgba(0, 123, 255, 0.7), rgba(0, 123, 255, 0.7)), url("") center/cover no-repeat;
+      color: white;
+      padding: 100px 0;
+    }
+
+    .img-card {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .logo {
+      width: 45px;
+      height: 45px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="https://img.freepik.com/vector-gratis/diseno-logotipo-hospital-vector-cruz-medica_53876-136743.jpg?semt=ais_hybrid&w=740&q=80" alt="Logo Hospital Dr. Sano" class="logo me-2">
+        Hospital Dr. Sano
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#medicos">Médicos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resenas">Reseñas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#promociones">Promociones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reservas">Reservas</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INICIO -->
+  <header class="hero text-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Hospital Dr. Sano</h1>
+      <p class="lead">Cuidamos tu salud con atención profesional y humana.</p>
+      <a href="#reservas" class="btn btn-light btn-lg">Reservar cita</a>
+    </div>
+  </header>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Nuestros Servicios</h2>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="https://cdn.aarp.net/content/dam/aarp/health/conditions_treatments/2019/07/1140-hospital-emergency-sign-esp.jpg" class="card-img-top img-card" alt="Servicio de emergencia">
+            <div class="card-body">
+              <h5 class="card-title">Emergencia</h5>
+              <p class="card-text">Atención rápida para casos urgentes durante todo el día.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8idjjXDl1kMLvxag-YfGdmt4IqgVEr-v8oQ&s" class="card-img-top img-card" alt="Consultas médicas">
+            <div class="card-body">
+              <h5 class="card-title">Consultas Médicas</h5>
+              <p class="card-text">Atención con médicos especialistas en diferentes áreas.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDk7FIjBZG7hbIwuyXQBxWkm-w4KFoU1uH6g&s" class="card-img-top img-card" alt="Laboratorio clínico">
+            <div class="card-body">
+              <h5 class="card-title">Laboratorio</h5>
+              <p class="card-text">Análisis clínicos para el diagnóstico y control de enfermedades.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÉDICOS -->
+  <section id="medicos" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Nuestros Médicos</h2>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="https://img.freepik.com/foto-gratis/hermosa-joven-doctora-mirando-camara-oficina_1301-7807.jpg?semt=ais_hybrid&w=740&q=80" class="card-img-top img-card" alt="Médico especialista">
+            <div class="card-body">
+              <h5 class="card-title">Dra. Ana Torres</h5>
+              <p class="card-text">Especialidad: Pediatría</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="https://plus.unsplash.com/premium_photo-1658506671316-0b293df7c72b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZG9jdG9yfGVufDB8fDB8fHww" class="card-img-top img-card" alt="Médico especialista">
+            <div class="card-body">
+              <h5 class="card-title">Dr. Luis Ramírez</h5>
+              <p class="card-text">Especialidad: Cardiología</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 text-center">
+            <img src="https://www.shutterstock.com/image-photo/portrait-young-confident-smiling-woman-600nw-2745619673.jpg" class="card-img-top img-card" alt="Médico especialista">
+            <div class="card-body">
+              <h5 class="card-title">Dra. María López</h5>
+              <p class="card-text">Especialidad: Medicina General</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEÑAS -->
+  <section id="resenas" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Reseñas de Pacientes</h2>
+
+      <div class="row g-4" id="listaResenas">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5>Carlos M.</h5>
+              <p>"Muy buena atención y médicos amables."</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5>Rosa P.</h5>
+              <p>"Me atendieron rápido y con mucho respeto."</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5>Jorge L.</h5>
+              <p>"Las instalaciones son limpias y ordenadas."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMOCIONES -->
+  <section id="promociones" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Promociones Vigentes</h2>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="alert alert-info">
+            <h5>Chequeo general</h5>
+            <p>Promoción especial en chequeos preventivos durante este mes.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="alert alert-success">
+            <h5>Campaña de laboratorio</h5>
+            <p>Descuentos en análisis clínicos seleccionados.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Historia, Misión y Visión</h2>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h4>Historia</h4>
+          <p>El Hospital Dr. Sano nació con el objetivo de brindar atención médica de calidad a la comunidad.</p>
+        </div>
+
+        <div class="col-md-4">
+          <h4>Misión</h4>
+          <p>Brindar servicios de salud con responsabilidad, respeto y compromiso hacia nuestros pacientes.</p>
+        </div>
+
+        <div class="col-md-4">
+          <h4>Visión</h4>
+          <p>Ser un hospital reconocido por su buena atención, tecnología y calidad humana.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVAS -->
+  <section id="reservas" class="py-5 bg-primary text-white">
+    <div class="container">
+      <h2 class="text-center mb-4">Reserva tu Cita</h2>
+
+      <form id="formReserva" class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Nombre completo</label>
+          <input type="text" class="form-control" id="nombre" required>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Teléfono</label>
+          <input type="text" class="form-control" id="telefono" required>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Especialidad</label>
+          <select class="form-select" id="especialidad" required>
+            <option value="">Seleccione una opción</option>
+            <option>Pediatría</option>
+            <option>Cardiología</option>
+            <option>Medicina General</option>
+            <option>Laboratorio</option>
+          </select>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Fecha</label>
+          <input type="date" class="form-control" id="fecha" required>
+        </div>
+
+        <div class="col-12">
+          <label class="form-label">Mensaje adicional</label>
+          <textarea class="form-control" id="mensaje" rows="3"></textarea>
+        </div>
+
+        <div class="col-12 text-center">
+          <button type="submit" class="btn btn-light btn-lg">Enviar reserva</button>
+        </div>
+      </form>
+
+      <div id="resultadoReserva" class="mt-4"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© 2026 Hospital Dr. Sano - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Archivo JavaScript propio -->
+  <script src="script.js"></script>
+
+</body>
+</html>
